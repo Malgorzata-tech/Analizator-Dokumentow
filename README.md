@@ -1,4 +1,4 @@
-# Analizator Dokumentów — Data Insight Dashboard
+# Analizator Dokumentów
 
 Krótki opis
 ------------
