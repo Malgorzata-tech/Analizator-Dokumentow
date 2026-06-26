@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+
+# Virtual environment
+venv/
+.env
+
+# Visual Studio
+.vs/
+
+# Node
+node_modules/
+/dist
+
+# Build
+build/
+
+# OS
+.DS_Store
+Thumbs.db

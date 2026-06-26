@@ -1,0 +1,5 @@
+fastapi
+uvicorn[standard]
+python-multipart -- for handling file uploads (upload plików)
+pypdf -- for PDF processing (odczyt PDF)
+python-docx -- for DOCX processing (odczyt .docx)
